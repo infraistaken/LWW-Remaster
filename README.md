@@ -32,7 +32,7 @@ The same moment of the game: the untouched original above, the remaster below.
 
 ## Install
 
-1. Download `LWW-Remaster-Setup-1.0.0.exe` from [Releases](../../releases/latest).
+1. Download `LWW-Remaster-Setup-1.0.1.exe` from [Releases](../../releases/latest).
 2. Run it and choose the game folder (the one with `Narnia.exe`). Tick "HD textures" if you want them.
 3. Play as always. Settings: pause, Options, Remaster Settings.
 
@@ -40,8 +40,9 @@ Uninstall: Windows Settings, Apps, "LWW Remaster". Everything the installer adde
 
 ## Requirements
 
-- The PC version 1.0.0.1 of the game (the English release; `Narnia.exe` with 3,834,376 bytes). The installer checks it.
-  Other versions and modified exe files are not supported.
+- The PC version 1.0.0.1 of the game (the English release; `Narnia.exe` with 3,834,376 bytes). Since 1.0.1 another
+  `Narnia.exe` file is fine too if the game inside is the same: the remaster checks the game's code when it starts, and
+  if it is a different build the game simply runs as before and tells you once.
 - Windows 10 or 11. Path tracing: a graphics card with Direct3D 11. HD textures: a graphics card with Vulkan.
 
 ## Problems
