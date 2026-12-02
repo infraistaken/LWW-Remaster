@@ -32,7 +32,7 @@ The same moment of the game: the untouched original above, the remaster below.
 
 ## Install
 
-1. Download `LWW-Remaster-Setup-1.0.1.exe` from [Releases](../../releases/latest).
+1. Download `LWW-Remaster-Setup-1.0.2.exe` from [Releases](../../releases/latest).
 2. Run it and choose the game folder (the one with `Narnia.exe`). Tick "HD textures" if you want them.
 3. Play as always. Settings: pause, Options, Remaster Settings.
 
@@ -50,6 +50,9 @@ Uninstall: Windows Settings, Apps, "LWW Remaster". Everything the installer adde
 Every feature can be switched off in `NarniaFix.ini` in the game folder (for example `PathTracing = 0` or
 `FrameInterpolation = 0`). `NarniaFix.log` next to it says what happened. F9 switches the light and shade effects off
 and on, to compare with the original.
+
+If the game closed right away when started from the Start menu entry or from "Play now" at the end of the setup,
+install 1.0.2: versions 1.0.0 and 1.0.1 started it in the wrong folder.
 
 ## Made with
 
